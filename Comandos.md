@@ -10,10 +10,10 @@ Por enquanto, Big Charles possui 3 comandos disponíveis via mensagens em canais
 > **Sintaxe**: `!pattern [action] [arg1] [arg2] ...`
 
 `[action]` deve ser uma das seguintes:
-- [**Set**](#set): Adiciona ou altera um padrão.
-- [**Del**](#del): Remove um padrão.
+- [**set**](#set): Adiciona ou altera um padrão.
+- [**del**](#del): Remove um padrão.
 
-#### Set
+#### set
 
   **_Exemplo_**:
 
@@ -59,7 +59,7 @@ Por enquanto, Big Charles possui 3 comandos disponíveis via mensagens em canais
   !pattern set <oi|olá|e\saí> `oi, tudo bem?` 80
   ```
   
-#### Del
+#### del
 
   **__Exemplo__**:
 
