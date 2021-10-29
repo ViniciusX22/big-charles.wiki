@@ -28,7 +28,7 @@ Por enquanto, Big Charles possui 3 comandos disponíveis via mensagens em canais
   Para padrões e/ou respostas compostas (múltiplas palavras), envolva os valores entre acentos graves (` `` `):
 
   ```
-  !pattern set \`olá, tudo bem?` `oi, tudo sim`
+  !pattern set `olá, tudo bem?` `oi, tudo sim`
   ```
 
   É possível também ajustar a frequência cuja correspondência desse padrão gerará a resposta selecionada. Para isso, coloque como terceiro argumento a chance em `porcentagem%`:
