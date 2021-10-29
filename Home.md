@@ -2,4 +2,6 @@
 
 **Obs**: wiki em construção 🚧
 
-Acesse o roadmap [aqui](https://github.com/ViniciusX22/big-charles/wiki/Roadmap).
+### **Índice**
+- [Comandos](https://github.com/ViniciusX22/big-charles/wiki/Comandos)
+- [Roadmap](https://github.com/ViniciusX22/big-charles/wiki/Roadmap)
