@@ -1,5 +1,5 @@
 Por enquanto, Big Charles possui 3 comandos disponíveis via mensagens em canais. São estes:
-- `pattern`: Adição, alteração ou remoção de textos e padrões de correspondência.
+- `pattern`: Adição, alteração ou remoção de padrões de correspondência.
 - `patterns`: Listagem dos padrões cadastrados para o servidor.
 - `delimiter`: Altera o delimitador para comandos no servidor. O padrão é `!`.
 
