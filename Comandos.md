@@ -58,6 +58,12 @@ Por enquanto, Big Charles possui 3 comandos disponíveis via mensagens em canais
   ```
   !pattern set <oi|olá|e\saí> `oi, tudo bem?` 80
   ```
+
+  Se, por algum acaso, precisar criar um padrão de texto simples que comece com `<` e termine com `>`, basta apenas _escapar_ esses delimitadores com uma barra invertida (`\`):
+
+  ```
+  !pattern set `\<texto simples\>` resposta
+  ```
   
 #### del
 
