@@ -83,7 +83,7 @@ Por enquanto, Big Charles possui 3 comandos disponíveis via mensagens em canais
 
 ### patterns
 
-> **Sintaxe**: `!patterns`
+> **Sintaxe**: `!patterns [page]`
 
 **_Exemplo_**:
 
@@ -91,12 +91,40 @@ Por enquanto, Big Charles possui 3 comandos disponíveis via mensagens em canais
 !patterns
 ```
 
-Exibe a lista de padrões, contendo a resposta e chance de correspondência:
+Exibe a lista completa de padrões ou em uma página específica, contendo a resposta e chance de correspondência:
 
 ```
+Página [1/4]
 1 - olá = (100%) oi
 2 - ei = (50%) eai
 3 - olá, tudo bem? = (100%) oi, tudo sim
+```
+
+Opcionalmente, forneça um número como argumento para listar uma página específica:
+
+```
+!patterns 3
+
+Página [3/4]
+7 - olá = (100%) oi
+8 - ei = (50%) eai
+9 - olá, tudo bem? = (100%) oi, tudo sim
+```
+
+O máximo de padrões exibidos por página é `30`, devido ao limite de caracteres por mensagem do Discord. Para mostrar todos de uma vez (divido em diferentes linhas), use `full`:
+
+```
+!patterns full
+
+1 - olá = (100%) oi
+2 - ei = (50%) eai
+3 - olá, tudo bem? = (100%) oi, tudo sim
+4 - hey = (100%) opa
+5 - opa = (50%) opa meu bom
+6 - fala tu = (100%) eai, como tá?
+7 - eai! = (100%) opa, eai?
+8 - ow = (50%) ow
+9 - bora? = (100%) bora
 ```
 
 ***
