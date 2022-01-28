@@ -2,6 +2,8 @@ Por enquanto, Big Charles possui 3 comandos disponíveis via mensagens em canais
 - `pattern`: Adição, alteração ou remoção de padrões de correspondência.
 - `patterns`: Listagem dos padrões cadastrados no servidor.
 - `delimiter`: Altera o delimitador para comandos no servidor. O padrão é `!`.
+- `figlet`: Exibe textos como caracteres ASCII (baseado em [FIGlet](http://www.figlet.org/)).
+- `help`: Mostra o link para esta documentação.
 
 ***
 
@@ -146,3 +148,48 @@ Em seguida use o caractere para executar comandos:
 ```
 $pattern set `bom dia` `bom dia` 
 ```
+
+***
+
+### figlet
+
+> **Sintaxe**: `!figlet [options] [text...]`
+
+Opções:
+`f=<fonte>, font=<fonte>` - (Opcional) Utilize `f=` ou `font=`para especificar a fonte desejada. 
+
+**_Exemplo_**:
+
+```
+!figlet f=avatar opa
+
+ ____  ____  ____ 
+/  _ \/  __\/  _ \
+| / \||  \/|| / \|
+| \_/||  __/| |-||
+\____/\_/   \_/ \|
+```
+
+```
+!figlet font=3-d fonte daora
+
+
+   ****                     **          
+  /**/                     /**          
+ ******  ******  *******  ******  ***** 
+///**/  **////**//**///**///**/  **///**
+  /**  /**   /** /**  /**  /**  /*******
+  /**  /**   /** /**  /**  /**  /**//// 
+  /**  //******  ***  /**  //** //******
+  //    //////  ///   //    //   ////// 
+      **                                    
+     /**                                    
+     /**  ******    ******  ******  ******  
+  ****** //////**  **////**//**//* //////** 
+ **///**  ******* /**   /** /** /   ******* 
+/**  /** **////** /**   /** /**    **////** 
+//******//********//****** /***   //********
+ //////  ////////  //////  ///     //////// 
+```
+
+Caso emita a fonte, `standard` será utilizada como padrão.
