@@ -192,4 +192,4 @@ Opções:
  //////  ////////  //////  ///     //////// 
 ```
 
-Caso emita a fonte, `standard` será utilizada como padrão.
+Caso emita a fonte, `standard` será utilizada como padrão. Você pode encontrar exemplos de fontes disponíveis [aqui](http://www.figlet.org/examples.html).
