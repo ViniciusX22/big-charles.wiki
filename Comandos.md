@@ -66,6 +66,14 @@ Por enquanto, Big Charles possui 5 comandos disponíveis via mensagens em canais
   ```
   !pattern set `\<texto simples\>` resposta
   ```
+
+  Outra maneira de correspondência seria pelo autor da mensagem, ou seja, a resposta seria enviada com base no _usuário_ que a escreveu ao invés do _conteúdo_ da mensagem escrita:
+
+  ```
+  !pattern set user:123456789 `Olá, tudo bem?`
+  ```
+  
+  A sintaxe `user:<id>` é usada para identificar o usuário alvo, onde _\<id\>_ seria o `id` do mesmo dentro do Discord (é possível obtê-lo selecionando a opção "Copiar ID" no menu de contexto do membro, tendo o Modo Desenvolvedor ativado). A razão de se usar algo tão _baixo nível_ é para não precisar marcar a pessoa em questão sempre que for adicionar uma nova frase resposta (também ajuda no efeito _surpresa_).
   
 #### del
 
