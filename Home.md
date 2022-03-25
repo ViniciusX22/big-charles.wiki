@@ -1,4 +1,4 @@
-### Bem-vinde à wiki de Big Charles!
+### Boas-vindas à wiki de Big Charles!
 
 **Obs**: wiki em construção 🚧
 
